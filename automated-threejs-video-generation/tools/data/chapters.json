@@ -1,0 +1,122 @@
+{
+  "meta": {
+    "id": "ep-cyber-covid",
+    "series": "INTELIGÊNCIA LTDA · LIGANDO OS PONTOS",
+    "title": "Cyber Covid: o dia zero",
+    "subtitle": "Daniel Lopez e Rogério Vilela — o primeiro minuto",
+    "sourceVideo": "https://youtu.be/OzguqgeuZ1s",
+    "sourceTitle": "As IAs estão DESENVOLVENDO EMOÇÕES? - DANIEL LOPEZ",
+    "duration": 60,
+    "fps": 30
+  },
+
+  "scene": {
+    "introTitleUntil": 3.6,
+    "walkSpeed": 1.7,
+    "neonSigns": ["ZERO DAY", "CYBER COVID", "LOCKDOWN", "OFFLINE", "SEM VACINA"],
+    "palette": { "fog": "#1d2f40", "neon": "#ff8a4c", "paper": "#efe6d2", "ink": "#16130f", "accent": "#c8321e" }
+  },
+
+  "images": {
+    "datacenter": { "file": "datacenter.jpg", "credit": "Datacenter Server Racks — Wikimedia Commons (CC BY 2.0)" },
+    "wcmap":      { "file": "wcmap.png",      "credit": "Mapa WannaCry — Wikimedia Commons (CC BY-SA 3.0)" },
+    "virus":      { "file": "virus.jpg",      "credit": "NIAID · SARS-CoV-2 — Wikimedia Commons (CC BY 2.0)" },
+    "wannacry":   { "file": "wannacry.jpg",   "credit": "Freddy2001 · Munique, 2017 — Wikimedia Commons (CC BY-SA 3.0)" },
+    "vaccine":    { "file": "vaccine.jpg",    "credit": "U.S. Census Bureau — Wikimedia Commons (domínio público)" },
+    "lockdown":   { "file": "lockdown.jpg",   "credit": "J. Vernex · Lisboa, 2020 — Wikimedia Commons (CC BY-SA 4.0)" },
+    "network":    { "file": "network.jpg",    "credit": "Cabos de rede — Wikimedia Commons (CC BY-SA 3.0)" }
+  },
+
+  "chapters": [
+    {
+      "id": "dia-zero",
+      "number": 1,
+      "start_time": 4.0,
+      "end_time": 13.5,
+      "side": "right",
+      "kicker": "DIA ZERO",
+      "headline": "Não seja pego de surpresa no “dia zero”",
+      "subtitle": "Vulnerabilidade desconhecida do fabricante, explorada antes de existir correção. O alerta de um artigo que Daniel Lopez levou ao programa.",
+      "image": "datacenter",
+      "imageCaption": "Salas de servidores: o alvo de qualquer ataque em escala",
+      "inset": { "image": "wcmap", "caption": "Precedente: WannaCry (2017) atingiu mais de 150 países" },
+      "reference": "Artigo citado por Daniel Lopez · Inteligência Ltda, 0:04–0:13",
+      "search": {
+        "query": "dia zero cibersegurança",
+        "suggestions": ["dia zero cibersegurança", "o que é vulnerabilidade zero-day", "zero-day exploit exemplos", "wannacry foi um zero-day"]
+      }
+    },
+    {
+      "id": "cyber-covid",
+      "number": 2,
+      "start_time": 16.5,
+      "end_time": 28.5,
+      "side": "right",
+      "kicker": "CYBER COVID",
+      "headline": "“Covid cibernético” se espalharia mais rápido que o vírus biológico",
+      "subtitle": "O artigo compara a pandemia biológica com uma pandemia cibernética: a velocidade de propagação seria muito maior.",
+      "image": "virus",
+      "imageCaption": "SARS-CoV-2 ao microscópio eletrônico, colorizado",
+      "inset": { "image": "wannacry", "caption": "Painel da Deutsche Bahn afetado pelo WannaCry, Munique, 2017" },
+      "reference": "Comparação: pandemia biológica × pandemia cibernética · 0:13–0:29",
+      "search": {
+        "query": "pandemia cibernética",
+        "suggestions": ["pandemia cibernética o que é", "cyber pandemic world economic forum", "ataque cibernético global simulação", "cyber covid"]
+      }
+    },
+    {
+      "id": "sem-vacina",
+      "number": 3,
+      "start_time": 32.0,
+      "end_time": 42.5,
+      "side": "right",
+      "kicker": "SEM VACINA",
+      "headline": "No vírus havia vacina. E no ataque cibernético?",
+      "subtitle": "“Qual é a vacina?” — a resposta do artigo: não existe vacina para uma pandemia cibernética.",
+      "image": "vaccine",
+      "imageCaption": "A vacina foi a saída na pandemia viral",
+      "inset": { "image": "datacenter", "caption": "No mundo digital, não há dose que proteja todos os sistemas" },
+      "reference": "Pandemia viral × pandemia cibernética · 0:32–0:41",
+      "search": {
+        "query": "vacina contra ataque cibernético",
+        "suggestions": ["vacina contra ataque cibernético", "patch de segurança emergencial", "backup offline como proteção", "plano de resposta a incidentes"]
+      }
+    },
+    {
+      "id": "lockdown",
+      "number": 4,
+      "start_time": 45.0,
+      "end_time": 52.0,
+      "side": "left",
+      "kicker": "LOCKDOWN DIGITAL",
+      "headline": "A saída seria um lockdown… desligar a internet?",
+      "subtitle": "Os autores dizem que apenas desligar não adianta — e que a ideia é outra.",
+      "image": "lockdown",
+      "imageCaption": "Praça do Comércio, Lisboa, vazia durante o lockdown de 2020",
+      "inset": { "image": "network", "caption": "Desligar a rede: o “lockdown” do mundo digital" },
+      "reference": "Lockdown cibernético segundo o artigo · 0:43–0:51",
+      "search": {
+        "query": "desligar a internet resolve",
+        "suggestions": ["desligar a internet resolve?", "lockdown digital o que é", "kill switch da internet", "o que acontece se a internet cair"]
+      }
+    },
+    {
+      "id": "preservar",
+      "number": 5,
+      "start_time": 54.5,
+      "end_time": 60.0,
+      "side": "right",
+      "kicker": "PRESERVAR",
+      "headline": "Desligar para preservar o que ainda não foi infectado",
+      "subtitle": "Proteger os equipamentos limpos enquanto se enfrenta a contaminação — e então vem o desafio.",
+      "image": "network",
+      "imageCaption": "Equipamentos de rede: o que precisa ser isolado a tempo",
+      "inset": { "image": "wcmap", "caption": "Contágio digital cruza fronteiras em horas" },
+      "reference": "Estratégia de contenção · 0:54–1:00",
+      "search": {
+        "query": "isolar sistemas infectados",
+        "suggestions": ["isolar sistemas infectados", "air gap o que é", "segmentação de rede", "backup offline 3-2-1"]
+      }
+    }
+  ]
+}
